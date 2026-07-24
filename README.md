@@ -1,175 +1,109 @@
-<div align="center">
+<h1 align="center">Hi 👋 I'm Jatin Kumar</h1>
 
-# Hi, I'm Jatin Kumar 👋
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=ECE+Student+%40+NIT+Jalandhar;Frontend+Developer;Web+Technologies+Enthusiast;Always+Learning+%2C+Always+Building" alt="Typing SVG" />
+</p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=ECE+Undergraduate+%40+NIT+Jalandhar;Frontend+Developer;Software+Engineering+Enthusiast;Data+Structures+%26+Algorithms;Building+Projects+%26+Solving+Problems" alt="Typing SVG" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=jatinkumar&color=blueviolet&style=flat" alt="Profile views" />
+</p>
 
-<p>
-  <a href="https://github.com/Jatink25">
-    <img src="https://img.shields.io/badge/GitHub-Jatink25-181717?style=for-the-badge&logo=github" />
+---
+
+### 🚀 About Me
+
+I am an ECE student at NIT Jalandhar with a strong interest in Frontend Development and Web Technologies.
+
+I have completed a Summer Internship in Cyber Security at CDAC Noida and I actively build web-based projects using HTML, CSS and JavaScript.
+
+---
+
+### 🛠 Skills
+
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React.js-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+
+**HTML • CSS • JavaScript • React.js • C++ • python • Java • Git • GitHub**
+
+---
+
+### 📌 Experience
+
+- 🔐 **Cyber Security Intern (Summer)** – CDAC Noida
+- 🏆 **Hackathon Participant** – IIT Ropar
+
+---
+
+### 📂 Projects
+
+<table>
+  <tr>
+    <td>
+      <b>🌫 AQI Prediction System</b><br/>
+      Arduino-based air quality monitoring and AQI prediction system using sensor data, Python, and Machine Learning
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>🤖 Chatbot Web Application</b><br/>
+      Interactive chatbot with clean UI
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>🛒 Amazon Clone (Frontend)</b><br/>
+      E-commerce website UI built using HTML & CSS
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>💱 Currency Converter</b><br/>
+      Real-time currency conversion using JavaScript
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>✊✋✌️ Rock Paper Scissors Game</b><br/>
+      Simple game built with JavaScript
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jatinkumar&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jatinkumar&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jatinkumar&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+### 📫 Connect with Me
+
+<p align="left">
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/jatin-kumar/">
-    <img src="https://img.shields.io/badge/LinkedIn-Jatin%20Kumar-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://jatink25.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=googlechrome" />
-  </a>
-  <a href="mailto:jatinkumar@example.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" />
-  </a>
-  <a href="https://leetcode.com/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode" />
+  <a href="mailto:YOUR-EMAIL@example.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=Jatink25&style=for-the-badge&color=0e75b6" />
-
-</div>
-
 ---
 
-# About Me
-
-🎓 **ECE Undergraduate** at **Dr. B. R. Ambedkar National Institute of Technology (NIT) Jalandhar**
-
-I'm passionate about building modern web applications while continuously improving my problem-solving skills through Data Structures & Algorithms.
-
-My primary interests include Frontend Development, Software Engineering, and creating user-friendly applications with clean architecture and scalable code.
-
----
-
-# Current Focus
-
-- Solving Data Structures & Algorithms problems daily
-- Building React projects
-- Learning Full Stack Development
-- Improving Software Engineering fundamentals
-- Preparing for Software Engineering internships and placements
-
----
-
-# Tech Stack
-
-<div align="center">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=cpp,js,python,java" />
-
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=html,css,react" />
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-
-</div>
-
----
-
-# Experience
-
-### Cyber Security Intern
-**CDAC Noida**
-
-- Worked on cybersecurity concepts and practical exposure.
-- Strengthened analytical and technical problem-solving skills.
-
----
-
-### Hackathon Participant
-
-**IIT Ropar**
-
-- Collaborated in a competitive development environment.
-- Built solutions under strict deadlines while working in a team.
-
----
-
-# Featured Projects
-
-| Project | Tech Stack | Description |
-|---------|------------|-------------|
-| **AQI Prediction System** | Arduino • Python • Machine Learning • MQ135 • OLED | Smart AQI monitoring system capable of displaying and predicting air quality using embedded hardware and ML. |
-| **ChatBot Web Application** | React • JavaScript • CSS | Interactive chatbot interface built using modern React components. |
-| **Portfolio Website** | HTML • CSS • JavaScript | Personal portfolio showcasing projects and technical skills. |
-| **Amazon Clone** | HTML • CSS | Responsive clone inspired by Amazon's homepage. |
-| **Currency Converter** | JavaScript • API | Real-time currency conversion using exchange rate APIs. |
-| **Rock Paper Scissors Game** | HTML • CSS • JavaScript | Browser-based game with interactive UI and game logic. |
-
----
-
-# Coding Activity
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Jatink25&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jatink25&layout=compact&theme=github_dark&hide_border=true"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Jatink25&theme=github-dark-blue&hide_border=true"/>
-
-</div>
-
----
-
-# Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jatink25&theme=github-dark&hide_border=true&area=true"/>
-
-</div>
-
----
-
-# What I'm Looking For
-
-- Software Engineering Internships
-- Frontend Development Opportunities
-- Web Development Projects
-- Placement Opportunities
-- Open Source Contributions
-
----
-
-# Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/Jatink25">
-<img src="https://img.shields.io/badge/GitHub-Jatink25-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://www.linkedin.com/in/jatin-kumar/">
-<img src="https://img.shields.io/badge/LinkedIn-Jatin%20Kumar-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://jatink25.github.io/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=googlechrome"/>
-</a>
-
-<a href="mailto:jatinkumar@example.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### *"Consistency compounds into excellence. Every commit is a step toward becoming a better engineer."*
-
-</div>
+<p align="center"><i>Thanks for stopping by! ⭐ this profile if you found it interesting.</i></p>
