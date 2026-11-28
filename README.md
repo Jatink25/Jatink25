@@ -28,12 +28,12 @@ I enjoy working with full-stack technologies, solving problems, and understandin
 | **Database** | MongoDB, MySQL |
 | **Tools** | Git, GitHub, Postman |
 
-
 ---
 
 ### 💻 Featured Projects
 
 #### 1. DevTrack — Project & Issue Management Platform
+
 A full-stack project management application designed to help teams organize projects, manage issues, and collaborate efficiently.
 
 - Role-based access: Owner, Collaborator, and Viewer
@@ -46,6 +46,7 @@ A full-stack project management application designed to help teams organize proj
 🔗 [Live Demo](https://devtrack-ap.netlify.app) | [Source Code](https://github.com/Jatink25/DevTrack)
 
 #### 2. Linklytics — URL Shortener
+
 A full-stack URL shortening application that generates compact links and tracks link engagement.
 
 - Short URL generation using Nano ID
@@ -55,13 +56,11 @@ A full-stack URL shortening application that generates compact links and tracks 
 
 **Tech:** React, Node.js, Express.js, MongoDB
 
-🔗 [Live Demo](https://linklytics-v.netlify.app) | [Source Code](https://github.com/Jatink25)
+🔗 [Live Demo](https://linklytics-v.netlify.app) | [GitHub Profile](https://github.com/Jatink25)
 
 ---
 
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Jatink25&show_icons=true&theme=github_dark&hide_border=true)
+### 📊 Most Used Languages
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jatink25&layout=compact&theme=github_dark&hide_border=true)
 
