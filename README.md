@@ -20,27 +20,14 @@ I enjoy working with full-stack technologies, solving problems, and understandin
 
 ### 🛠️ Tech Stack
 
-**Languages**
-- C++
-- JavaScript
-- SQL
+| Category | Technologies |
+|:---|:---|
+| **Languages** | C++, JavaScript, SQL |
+| **Frontend** | React.js, HTML5, CSS3, Tailwind CSS |
+| **Backend** | Node.js, Express.js, REST APIs |
+| **Database** | MongoDB, MySQL |
+| **Tools** | Git, GitHub, Postman |
 
-**Frontend**
-- React.js
-- HTML
-- CSS
-- Tailwind CSS
-
-**Backend**
-- Node.js
-- Express.js
-- REST APIs
-
-**Database & Tools**
-- MongoDB
-- MySQL
-- Git & GitHub
-- Postman
 
 ---
 
